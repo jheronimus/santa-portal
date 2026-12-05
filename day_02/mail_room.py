@@ -15,7 +15,7 @@ def has_wish(letter: str) -> bool:
 
 def wishes(letters: list[str]) -> list[str]:
     """Every wish, tidied. Letters with nothing written on them are left out."""
-    tidied = []
+    tidied: list[str] = []
     for letter in letters:
         if has_wish(letter):
             wish = tidy(letter)
